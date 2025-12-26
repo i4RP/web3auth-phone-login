@@ -11,7 +11,7 @@ const clientId = import.meta.env.VITE_WEB3AUTH_CLIENT_ID;
 const web3AuthContextConfig: Web3AuthContextConfig = {
   web3AuthOptions: {
     clientId,
-    web3AuthNetwork: WEB3AUTH_NETWORK.SAPPHIRE_MAINNET,
+    web3AuthNetwork: WEB3AUTH_NETWORK.SAPPHIRE_DEVNET,
     modalConfig: {
       connectors: {
         [WALLET_CONNECTORS.AUTH]: {
